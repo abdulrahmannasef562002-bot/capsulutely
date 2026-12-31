@@ -14,6 +14,17 @@ Public landing page for **Capsulutely — Dosing & Drug Safety Assistant**, host
 The site is static: HTML, CSS, JS and the Capsulutely logo assets. No build step, no server and no tracking.
 `version.json` is the update manifest used by the app's optional "Check for updates" button.
 
+## Current release
+
+[Capsulutely v3.7.0](https://github.com/abdulrahmannasef562002-bot/capsulutely/releases/tag/v3.7.0)
+
+- Android APK (arm64-v8a): `CAPSULUTELY-3.7.0.apk` — 41.55 MB
+- Windows 64-bit: `CAPSULUTELY-3.7.0-Windows.zip` — 63.06 MB
+- SHA-256 hashes and download URLs are in [`version.json`](version.json).
+
+This public repository holds the website and the release downloads. The app source code is kept
+separately in a private repository. Patient data is never part of this site or its releases.
+
 ## Local preview
 
 ```powershell
