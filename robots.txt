@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulrahmannasef562002-bot.github.io/capsulutely/sitemap.xml

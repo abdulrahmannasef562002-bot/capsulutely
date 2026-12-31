@@ -1,0 +1,19 @@
+{
+  "app": "Capsulutely",
+  "version": "3.7.0",
+  "released": "2026-12-31",
+  "notes": "Capsulutely 3.7.0 adds the official website and an optional update check. No patient data is uploaded.",
+  "downloads": {
+    "android": "https://github.com/abdulrahmannasef562002-bot/capsulutely/releases/download/v3.7.0/CAPSULUTELY-3.7.0.apk",
+    "windows": "https://github.com/abdulrahmannasef562002-bot/capsulutely/releases/download/v3.7.0/CAPSULUTELY-3.7.0-Windows.zip"
+  },
+  "sizes_mb": {
+    "android": 41.55,
+    "windows": 63.06
+  },
+  "sha256": {
+    "android": "f58b8fa78390a8c0a557de004b52aaa09e7ca6f56e50e03f68ee10c708e85592",
+    "windows": "eae2fef2fcf297f9eef358f996814109cf46df8b008dbec9f509d94f0e18b7e2"
+  },
+  "release_url": "https://github.com/abdulrahmannasef562002-bot/capsulutely/releases/tag/v3.7.0"
+}
